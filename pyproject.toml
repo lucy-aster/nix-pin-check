@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nix-pin-check"
+version = "0.1.0"
+description = "Check whether an upstream GitHub fix is in a Nix flake pin"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+nix-pin-check = "nix_pin_check:main"
+
+[tool.setuptools]
+py-modules = ["nix_pin_check"]
